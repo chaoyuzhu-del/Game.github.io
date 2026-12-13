@@ -1,0 +1,36 @@
+{
+  "name": "hku-marketing-tycoon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run tests/unit tests/integration",
+    "test:e2e": "playwright test",
+    "preview": "vite preview",
+    "simulate": "node scripts/simulate.mjs",
+    "start": "node scripts/serve.mjs",
+    "assets:generate": "node scripts/draw-assets.mjs && node scripts/compose-audio.mjs",
+    "predev": "npm run assets:generate",
+    "prebuild": "npm run assets:generate"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "esbuild": "^0.28.2",
+    "fake-indexeddb": "^6.2.9",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.2",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  }
+}

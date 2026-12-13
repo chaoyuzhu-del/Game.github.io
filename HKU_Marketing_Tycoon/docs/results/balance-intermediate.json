@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "currency": "HKD",
+  "courseRentMultipliers": {
+    "D": 0.1,
+    "C": 0.3,
+    "B": 0.7,
+    "A": 1.42,
+    "A+": 2.15
+  },
+  "upgradeCostMultiplier": 0.4,
+  "mtrFees": {
+    "1": 2500,
+    "2": 5000,
+    "3": 10000,
+    "4": 22500
+  },
+  "utilityDiceMultipliers": {
+    "1": 500,
+    "2": 1000
+  },
+  "roles": {
+    "R01": {
+      "amount": 4000
+    },
+    "R02": {
+      "rate": 0.2
+    },
+    "R03": {
+      "rate": 0.2,
+      "cap": 5000
+    },
+    "R04": {
+      "rate": 0.5,
+      "cap": 5000
+    },
+    "R05": {
+      "every": 5,
+      "amount": 4000
+    },
+    "R06": {
+      "rate": 0.15
+    },
+    "R07": {
+      "purchaseRate": 0.15,
+      "feeRate": 0.3
+    },
+    "R08": {
+      "rate": 0.15
+    },
+    "R09": {
+      "rate": 0.4
+    },
+    "R10": {
+      "chance": 0.35
+    },
+    "R11": {
+      "rate": 0.25
+    }
+  },
+  "attacks": {
+    "A": {
+      "cost": 15000,
+      "successRate": 0.4
+    },
+    "B": {
+      "cost": 12000,
+      "successRate": 0.45
+    },
+    "C": {
+      "cost": 8000,
+      "successRate": 0.6,
+      "turns": 1
+    },
+    "D": {
+      "cost": 6000,
+      "successRate": 0.7,
+      "turns": 1
+    },
+    "E": {
+      "cost": 3000,
+      "successRate": 0.75
+    },
+    "F": {
+      "cost": 5000,
+      "successRate": 0.75,
+      "amount": 10000
+    },
+    "G": {
+      "cost": 4000,
+      "successRate": 0.7,
+      "turns": 1
+    },
+    "H": {
+      "cost": 3000,
+      "successRate": 0.75,
+      "turns": 1
+    }
+  },
+  "cards": {
+    "E01": {
+      "fallbackCash": 5000
+    },
+    "E02": {
+      "amount": 12000
+    },
+    "E03": {
+      "amount": 8000
+    },
+    "E04": {
+      "amount": 8000
+    },
+    "E05": {
+      "amount": 5000
+    },
+    "E06": {
+      "amount": 4000
+    },
+    "E07": {
+      "amount": 3000
+    },
+    "E08": {
+      "amount": 2000
+    },
+    "E09": {
+      "rolls": 1
+    },
+    "E10": {},
+    "E11": {
+      "amount": -10000
+    },
+    "E12": {
+      "amount": -9000
+    },
+    "E13": {
+      "amount": -6000
+    },
+    "E14": {
+      "amount": -5000
+    },
+    "E15": {
+      "amount": -5000
+    },
+    "E16": {
+      "amount": -4000
+    },
+    "E17": {
+      "amount": -3000
+    },
+    "E18": {},
+    "E19": {},
+    "E20": {
+      "turns": 1
+    },
+    "E21": {
+      "attackId": "F"
+    },
+    "E22": {
+      "attackId": "G"
+    },
+    "A01": {},
+    "A02": {},
+    "A03": {
+      "destination": 5,
+      "goReward": false
+    },
+    "A04": {},
+    "A05": {
+      "fallbackCash": 5000
+    },
+    "A06": {
+      "fallbackCash": 5000
+    },
+    "A07": {
+      "amount": 6000
+    },
+    "A08": {
+      "amount": 5000
+    },
+    "A09": {
+      "amount": 6000
+    },
+    "A10": {
+      "amount": 3000
+    },
+    "A11": {
+      "amount": -7000
+    },
+    "A12": {
+      "amount": -6000
+    },
+    "A13": {
+      "amount": -4000
+    },
+    "A14": {
+      "amount": -3000
+    },
+    "A15": {
+      "amount": 3000,
+      "gradePoints": {
+        "D": 1,
+        "C": 2,
+        "B": 3,
+        "A": 4,
+        "A+": 4.3
+      }
+    },
+    "A16": {
+      "steps": -3
+    },
+    "A17": {},
+    "A18": {
+      "turns": 1
+    },
+    "A19": {
+      "steps": -2
+    },
+    "A20": {
+      "steps": -3
+    },
+    "A21": {
+      "attackId": "A"
+    },
+    "A22": {
+      "attackId": "B"
+    },
+    "A23": {
+      "attackId": "D"
+    },
+    "A24": {
+      "attackId": "H"
+    },
+    "G01": {},
+    "G02": {
+      "amount": 5000
+    },
+    "G03": {
+      "amount": 8000
+    },
+    "G04": {
+      "amount": 3000
+    },
+    "G05": {
+      "amount": 6000
+    },
+    "G06": {
+      "steps": 3
+    },
+    "G07": {
+      "amount": -8000
+    },
+    "G08": {
+      "amount": -4000
+    },
+    "G09": {
+      "amount": -5000
+    },
+    "G10": {
+      "turns": 1
+    },
+    "G11": {
+      "steps": -3
+    },
+    "G12": {
+      "amount": -5000
+    },
+    "G13": {
+      "attackId": "C"
+    },
+    "G14": {
+      "attackId": "E"
+    }
+  },
+  "globalEvents": {
+    "W01": {
+      "amount": 8000
+    },
+    "W02": {
+      "factor": 0.75
+    },
+    "W03": {
+      "amount": 5000
+    },
+    "W04": {
+      "factor": 0.5
+    },
+    "W05": {},
+    "W06": {},
+    "W07": {
+      "amount": -12000
+    },
+    "W08": {
+      "factor": 0.75
+    },
+    "W09": {
+      "rentFactor": 1.2,
+      "upgradeFactor": 1.2
+    },
+    "W10": {
+      "factor": 0.7
+    },
+    "W11": {},
+    "W12": {
+      "factor": 1.5
+    }
+  },
+  "missionRewards": {
+    "M01": 2000,
+    "M02": 5000,
+    "M03": 10000,
+    "M04": 6000,
+    "M05": 10000,
+    "M06": 5000,
+    "M07": 2000,
+    "M08": 3000,
+    "M09": 6000,
+    "M10": 12000,
+    "M11": 8000,
+    "M12": 15000,
+    "M13": 3000,
+    "M14": 5000,
+    "M15": 10000,
+    "M16": 15000,
+    "M17": 5000,
+    "M18": 8000,
+    "M19": 2000,
+    "M20": 6000,
+    "M21": 5000,
+    "M22": 2000,
+    "M23": 5000,
+    "M24": 5000
+  },
+  "ai": {
+    "baseReserveByStage": {
+      "early": {
+        "easy": 10000,
+        "normal": 20000,
+        "hard": 30000
+      },
+      "middle": {
+        "easy": 20000,
+        "normal": 35000,
+        "hard": 50000
+      },
+      "late": {
+        "easy": 30000,
+        "normal": 50000,
+        "hard": 75000
+      }
+    },
+    "riskRoleReserveFactors": {
+      "R09": 1.25,
+      "R04": 0.8
+    },
+    "attackWeights": {
+      "threat": 0.3,
+      "impact": 0.25,
+      "chance": 0.15,
+      "cost": 0.15,
+      "debtPressure": 0.1,
+      "revenge": 0.05
+    },
+    "tradeIllustrativeFactors": {
+      "ownGroupLoss": 0.35,
+      "buyerGroupGain": 0.25,
+      "urgentLiquidity": -0.2
+    },
+    "counterOfferFloorRatio": 0.78,
+    "lookaheadNormal": 1,
+    "lookaheadHardMax": 3
+  }
+}

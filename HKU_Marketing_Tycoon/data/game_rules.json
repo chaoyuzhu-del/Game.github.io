@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "titleZh": "港大营销大富翁",
+  "titleEn": "HKU Marketing Tycoon",
+  "platform": "desktop_web",
+  "humanCount": 1,
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "initialCash": 150000,
+  "goReward": 20000,
+  "tuition": 20000,
+  "luxuryTax": 10000,
+  "bankUnlimited": true,
+  "grades": [
+    "D",
+    "C",
+    "B",
+    "A",
+    "A+"
+  ],
+  "groupColors": {
+    "brown": "#946342",
+    "light_blue": "#84CFE8",
+    "pink": "#D77AA5",
+    "orange": "#F0A044",
+    "red": "#D34B4B",
+    "yellow": "#E8CE48",
+    "green": "#31965C",
+    "deep_blue": "#284E91"
+  },
+  "groupBonusMultiplier": 1.25,
+  "groupBonusExcluded": [
+    "MSMK7005"
+  ],
+  "mortgageRatio": 0.5,
+  "redemptionMultiplier": 1.1,
+  "gradeRefundRatio": 0.5,
+  "purchaseAuction": false,
+  "loans": false,
+  "upgradeOnFirstPurchase": false,
+  "upgradePerEligibleLanding": 1,
+  "maxCardsPerOwnTurn": 20,
+  "warning": {
+    "index": 10,
+    "fee": 5000,
+    "maxFailedAttempts": 3,
+    "maxPassesHeld": 1,
+    "incomeSuspended": true,
+    "attackImmune": true
+  },
+  "trade": {
+    "maxInitiatedPerOwnTurn": 1,
+    "maxCounterRounds": 3,
+    "emergencyMaxPerOpponentPerCrisis": 1,
+    "cashOnly": true,
+    "courseMustBeD": true,
+    "mustBeRedeemed": true
+  },
+  "attack": {
+    "paidUnlockOwnTurn": 6,
+    "paidCooldownOwnTurns": 3,
+    "maxPaidPerOwnTurn": 1,
+    "maxFreePerOwnTurn": 1,
+    "maxStoredFree": 3,
+    "maxCopiesPerType": 1,
+    "protection": "through_end_of_target_next_scheduled_own_turn"
+  },
+  "world": {
+    "firstEligibleRound": 4,
+    "triggerProbability": 0.25,
+    "minQuietRounds": 1,
+    "maxActive": 1
+  },
+  "missions": {
+    "initialSlots": 3,
+    "minEasyAtInitialAssignment": 1,
+    "maxCompletionsPerMissionPerGame": 1,
+    "autoReward": true,
+    "reroll": false
+  },
+  "ui": {
+    "boardBilingualAlways": true,
+    "logLimit": 100,
+    "minWidth": 1280,
+    "minHeight": 720,
+    "baseWidth": 1920,
+    "baseHeight": 1080,
+    "defaultTheme": "light",
+    "defaultSpeed": "normal",
+    "defaultCamera": "full",
+    "defaultMusicVolume": 0.6,
+    "defaultSoundVolume": 0.8,
+    "defaultLanguage": "browser_zh_or_en_fallback"
+  },
+  "persistence": {
+    "matchState": "memory_only",
+    "preferences": "localStorage",
+    "historyAchievements": "IndexedDB",
+    "voluntaryRetirementRecorded": false,
+    "abandonRecorded": false,
+    "forcedBankruptcyRecorded": true
+  },
+  "test": {
+    "gamesPerHomogeneousConfig": 100,
+    "configs": 15,
+    "totalBaselineGames": 1500,
+    "simulationRoundCap": 500,
+    "productionRoundCap": null
+  }
+}

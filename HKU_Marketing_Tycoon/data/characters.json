@@ -1,0 +1,189 @@
+[
+  {
+    "id": "R01",
+    "nameZh": "富二代",
+    "nameEn": "Rich Kid",
+    "skillType": "GO_BONUS",
+    "paramsRef": "roles.R01",
+    "descriptionZh": "每次领取起点奖励额外获得HK$4,000。",
+    "descriptionEn": "Receive HK$4,000 extra per eligible GO reward.",
+    "personalityZh": "积极扩张型",
+    "visualZh": "金边墨镜、蓝色外套、手提袋、腕表、咖啡，自信微笑。",
+    "aiWeights": {
+      "investment": 95,
+      "upgrade": 65,
+      "trade": 70,
+      "attack": 40
+    }
+  },
+  {
+    "id": "R02",
+    "nameZh": "卷王",
+    "nameEn": "Overachiever",
+    "skillType": "UPGRADE_DISCOUNT",
+    "paramsRef": "roles.R02",
+    "descriptionZh": "付费课程升级费减少20%。",
+    "descriptionEn": "Pay 20% less for paid course upgrades.",
+    "personalityZh": "学术投资型",
+    "visualZh": "圆框眼镜、厚教材、笔记本电脑、学习笔记，认真阅读。",
+    "aiWeights": {
+      "investment": 65,
+      "upgrade": 100,
+      "trade": 65,
+      "attack": 40
+    }
+  },
+  {
+    "id": "R03",
+    "nameZh": "社牛",
+    "nameEn": "Social Butterfly",
+    "skillType": "COURSE_RENT_DISCOUNT",
+    "paramsRef": "roles.R03",
+    "descriptionZh": "课程补课费减免20%，单次最多HK$5,000。",
+    "descriptionEn": "Reduce course rent paid by 20%, capped at HK$5,000 per payment.",
+    "personalityZh": "社交谈判型",
+    "visualZh": "时尚蓝色卫衣、手机、彩色挂件，挥手微笑。",
+    "aiWeights": {
+      "investment": 75,
+      "upgrade": 60,
+      "trade": 100,
+      "attack": 45
+    }
+  },
+  {
+    "id": "R04",
+    "nameZh": "锦鲤",
+    "nameEn": "Lucky Student",
+    "skillType": "EVENT_LOSS_DISCOUNT",
+    "paramsRef": "roles.R04",
+    "descriptionZh": "普通及全局负面事件的直接金钱损失减少50%，单次最多HK$5,000；不减免攻击、普通税费。",
+    "descriptionEn": "Reduce direct negative card/global event cash losses by 50%, capped at HK$5,000 per payment; not attacks or ordinary taxes.",
+    "personalityZh": "风险偏好型",
+    "visualZh": "蓝衣、红围巾、锦鲤挂件、幸运金币，眨眼。",
+    "aiWeights": {
+      "investment": 90,
+      "upgrade": 75,
+      "trade": 55,
+      "attack": 65
+    }
+  },
+  {
+    "id": "R05",
+    "nameZh": "打工人",
+    "nameEn": "Part-time Worker",
+    "skillType": "TURN_INCOME",
+    "paramsRef": "roles.R05",
+    "descriptionZh": "每完成5个有效自己的回合获得HK$4,000；停轮和未离开警告室不计，额外掷骰不重复计。",
+    "descriptionEn": "Receive HK$4,000 per five effective own turns; skipped and still-confined turns excluded; bonus rolls do not count separately.",
+    "personalityZh": "稳定发展型",
+    "visualZh": "蓝色商务衬衫、工作证、电脑包、咖啡，略疲惫。",
+    "aiWeights": {
+      "investment": 60,
+      "upgrade": 65,
+      "trade": 50,
+      "attack": 30
+    }
+  },
+  {
+    "id": "R06",
+    "nameZh": "选课大师",
+    "nameEn": "Course Sniper",
+    "skillType": "COURSE_PURCHASE_DISCOUNT",
+    "paramsRef": "roles.R06",
+    "descriptionZh": "正常购买无主课程减免15%，不适用于交易。",
+    "descriptionEn": "15% discount on ordinary unowned course purchases, not trades.",
+    "personalityZh": "课程收集型",
+    "visualZh": "蓝色连帽衫、平板电脑、课程表，选课得意。",
+    "aiWeights": {
+      "investment": 100,
+      "upgrade": 60,
+      "trade": 80,
+      "attack": 45
+    }
+  },
+  {
+    "id": "R07",
+    "nameZh": "地铁通勤王",
+    "nameEn": "MTR Expert",
+    "skillType": "MTR_DISCOUNTS",
+    "paramsRef": "roles.R07",
+    "descriptionZh": "购买无主地铁站减免15%，支付地铁站费用减免30%。",
+    "descriptionEn": "15% off unowned MTR purchases and 30% off MTR fees paid.",
+    "personalityZh": "交通垄断型",
+    "visualZh": "蓝帽、双肩包、耳机、交通卡、线路图。",
+    "aiWeights": {
+      "investment": 85,
+      "upgrade": 50,
+      "trade": 85,
+      "attack": 40
+    }
+  },
+  {
+    "id": "R08",
+    "nameZh": "学霸",
+    "nameEn": "Academic Star",
+    "skillType": "COURSE_RENT_BOOST",
+    "paramsRef": "roles.R08",
+    "descriptionZh": "课程补课费收入增加15%。",
+    "descriptionEn": "Increase owned course rent by 15%.",
+    "personalityZh": "高收益经营型",
+    "visualZh": "学士帽、蓝色毕业袍、奖章、A+成绩单。",
+    "aiWeights": {
+      "investment": 80,
+      "upgrade": 95,
+      "trade": 70,
+      "attack": 50
+    }
+  },
+  {
+    "id": "R09",
+    "nameZh": "省钱达人",
+    "nameEn": "Budget Master",
+    "skillType": "TAX_DISCOUNT",
+    "paramsRef": "roles.R09",
+    "descriptionZh": "棋盘学费和奢侈税减少40%。",
+    "descriptionEn": "Reduce board tuition and luxury tax by 40%.",
+    "personalityZh": "保守理财型",
+    "visualZh": "蓝T恤、计算器、优惠券、储蓄罐。",
+    "aiWeights": {
+      "investment": 50,
+      "upgrade": 50,
+      "trade": 65,
+      "attack": 20
+    }
+  },
+  {
+    "id": "R10",
+    "nameZh": "留学老油条",
+    "nameEn": "Campus Veteran",
+    "skillType": "ATTACK_IMMUNITY",
+    "paramsRef": "roles.R10",
+    "descriptionZh": "每次本应成功的攻击有独立35%概率免疫；不免疫全局事件。",
+    "descriptionEn": "Independent 35% immunity against otherwise successful attacks; no global event immunity.",
+    "personalityZh": "防御反击型",
+    "visualZh": "反戴蓝帽、休闲外套、校园地图，抱胸从容。",
+    "aiWeights": {
+      "investment": 70,
+      "upgrade": 70,
+      "trade": 65,
+      "attack": 85
+    }
+  },
+  {
+    "id": "R11",
+    "nameZh": "商科资本家",
+    "nameEn": "Business Strategist",
+    "skillType": "SPECIAL_RENT_BOOST",
+    "paramsRef": "roles.R11",
+    "descriptionZh": "地铁站、打印店、食堂收费增加25%。",
+    "descriptionEn": "Increase owned MTR and utility fees by 25%.",
+    "personalityZh": "商业垄断型",
+    "visualZh": "深蓝西装、领带、公文包、投资报告。",
+    "aiWeights": {
+      "investment": 90,
+      "upgrade": 50,
+      "trade": 90,
+      "attack": 60
+    }
+  }
+]

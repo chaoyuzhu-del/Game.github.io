@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A",
+    "nameZh": "学术举报",
+    "nameEn": "Academic Report",
+    "effect": "JAIL",
+    "paramsRef": "attacks.A",
+    "targetType": "player",
+    "descriptionZh": "送目标进入学术警告室；立即结束其正在进行的回合（如有）。",
+    "descriptionEn": "Send target to Academic Warning Room; end its active turn if applicable."
+  },
+  {
+    "id": "B",
+    "nameZh": "成绩复核",
+    "nameEn": "Grade Review",
+    "effect": "GRADE_DOWN",
+    "paramsRef": "attacks.B",
+    "targetType": "course",
+    "descriptionZh": "指定目标一门未抵押、D以上课程降一档，无退款。",
+    "descriptionEn": "Downgrade one selected active target course above D by one grade; no refund."
+  },
+  {
+    "id": "C",
+    "nameZh": "小组作业拖累",
+    "nameEn": "Group Project Free Rider",
+    "effect": "SKIP_NEXT",
+    "paramsRef": "attacks.C",
+    "targetType": "player",
+    "descriptionZh": "目标跳过下一自己的回合。",
+    "descriptionEn": "Target skips next own turn."
+  },
+  {
+    "id": "D",
+    "nameZh": "收益冻结",
+    "nameEn": "Revenue Freeze",
+    "effect": "FREEZE_COURSE_RENT",
+    "paramsRef": "attacks.D",
+    "targetType": "player",
+    "descriptionZh": "暂停目标课程收费，直至目标下一个自己的回合结束；特殊资产收费不受影响。",
+    "descriptionEn": "Freeze target course rent through end of its next own turn; MTR/utilities unaffected."
+  },
+  {
+    "id": "E",
+    "nameZh": "DDL轰炸",
+    "nameEn": "Deadline Overload",
+    "effect": "HALF_NEXT_ROLL",
+    "paramsRef": "attacks.E",
+    "targetType": "player",
+    "descriptionZh": "目标下一次正常骰子移动减半向上取整。",
+    "descriptionEn": "Halve target next normal dice movement, rounded up."
+  },
+  {
+    "id": "F",
+    "nameZh": "行政罚款",
+    "nameEn": "Administrative Penalty",
+    "effect": "FINE",
+    "paramsRef": "attacks.F",
+    "targetType": "player",
+    "descriptionZh": "目标向银行支付HK$10,000，资金不足进入债务处理。",
+    "descriptionEn": "Target pays HK$10,000 to bank; resolve debt if needed."
+  },
+  {
+    "id": "G",
+    "nameZh": "选课系统故障",
+    "nameEn": "Registration Error",
+    "effect": "NO_PAID_PURCHASE",
+    "paramsRef": "attacks.G",
+    "targetType": "player",
+    "descriptionZh": "目标下一自己的回合不能付费购买无主资产；免费获得仍允许。",
+    "descriptionEn": "Block paid acquisition of unowned assets next own turn; free acquisition allowed."
+  },
+  {
+    "id": "H",
+    "nameZh": "刷分限制",
+    "nameEn": "Grade Restriction",
+    "effect": "NO_UPGRADE",
+    "paramsRef": "attacks.H",
+    "targetType": "player",
+    "descriptionZh": "目标下一自己的回合不能升级，包括免费升级。",
+    "descriptionEn": "Block all upgrades next own turn, including free upgrades."
+  }
+]

@@ -1,0 +1,345 @@
+[
+  {
+    "index": 0,
+    "type": "go",
+    "nameZh": "开学注册日",
+    "nameEn": "GO / Registration Day",
+    "amount": 20000
+  },
+  {
+    "index": 1,
+    "type": "course",
+    "assetId": "MSMK7013",
+    "nameZh": "品牌战略",
+    "nameEn": "Branding Strategy",
+    "shortEn": "Branding Strategy",
+    "group": "brown",
+    "purchasePrice": 6000
+  },
+  {
+    "index": 2,
+    "type": "announcement",
+    "nameZh": "教务处公告",
+    "nameEn": "Academic Announcement"
+  },
+  {
+    "index": 3,
+    "type": "course",
+    "assetId": "MSMK7032",
+    "nameZh": "量化基础",
+    "nameEn": "Foundational Quantitative Skills in Marketing",
+    "shortEn": "Quantitative Skills",
+    "group": "brown",
+    "purchasePrice": 7000
+  },
+  {
+    "index": 4,
+    "type": "tax",
+    "nameZh": "缴纳学费",
+    "nameEn": "Tuition Fee",
+    "amount": 20000
+  },
+  {
+    "index": 5,
+    "type": "mtr",
+    "nameZh": "大学站",
+    "nameEn": "University Station",
+    "assetId": "MTR01",
+    "purchasePrice": 20000
+  },
+  {
+    "index": 6,
+    "type": "course",
+    "assetId": "MSMK7023",
+    "nameZh": "客户管理",
+    "nameEn": "Customer Management",
+    "shortEn": "Customer Management",
+    "group": "light_blue",
+    "purchasePrice": 8000
+  },
+  {
+    "index": 7,
+    "type": "email",
+    "nameZh": "邮件通知",
+    "nameEn": "Email"
+  },
+  {
+    "index": 8,
+    "type": "course",
+    "assetId": "MSMK7029",
+    "nameZh": "平台商业模式",
+    "nameEn": "Platform Business Models and the Sharing Economy",
+    "shortEn": "Platform Business Models",
+    "group": "light_blue",
+    "purchasePrice": 9000
+  },
+  {
+    "index": 9,
+    "type": "course",
+    "assetId": "MSMK7034",
+    "nameZh": "A/B 测试",
+    "nameEn": "A/B Testing in Product Management",
+    "shortEn": "A/B Testing",
+    "group": "light_blue",
+    "purchasePrice": 10000
+  },
+  {
+    "index": 10,
+    "type": "warning",
+    "nameZh": "学术警告室",
+    "nameEn": "Academic Warning Room"
+  },
+  {
+    "index": 11,
+    "type": "course",
+    "assetId": "MSMK7011",
+    "nameZh": "服务营销",
+    "nameEn": "Service Marketing and Management",
+    "shortEn": "Service Marketing",
+    "group": "pink",
+    "purchasePrice": 11000
+  },
+  {
+    "index": 12,
+    "type": "utility",
+    "nameZh": "打印店",
+    "nameEn": "Printing Shop",
+    "assetId": "U01",
+    "purchasePrice": 15000
+  },
+  {
+    "index": 13,
+    "type": "course",
+    "assetId": "MSMK7025",
+    "nameZh": "AI 与在线市场",
+    "nameEn": "AI, Algorithms, and Online Markets",
+    "shortEn": "AI & Online Markets",
+    "group": "pink",
+    "purchasePrice": 12000
+  },
+  {
+    "index": 14,
+    "type": "course",
+    "assetId": "MSMK7015",
+    "nameZh": "广告与整合",
+    "nameEn": "Advertising and Integrated Marketing Communication",
+    "shortEn": "Advertising & IMC",
+    "group": "pink",
+    "purchasePrice": 13000
+  },
+  {
+    "index": 15,
+    "type": "mtr",
+    "nameZh": "红磡站",
+    "nameEn": "Hung Hom Station",
+    "assetId": "MTR02",
+    "purchasePrice": 20000
+  },
+  {
+    "index": 16,
+    "type": "course",
+    "assetId": "MSMK7024",
+    "nameZh": "ESG 营销",
+    "nameEn": "ESG and Marketing for Social Impact",
+    "shortEn": "ESG Marketing",
+    "group": "orange",
+    "purchasePrice": 14000
+  },
+  {
+    "index": 17,
+    "type": "announcement",
+    "nameZh": "教务处公告",
+    "nameEn": "Academic Announcement"
+  },
+  {
+    "index": 18,
+    "type": "course",
+    "assetId": "MSMK7028",
+    "nameZh": "商业模拟",
+    "nameEn": "Business Simulation",
+    "shortEn": "Business Simulation",
+    "group": "orange",
+    "purchasePrice": 15000
+  },
+  {
+    "index": 19,
+    "type": "course",
+    "assetId": "MSMK7031",
+    "nameZh": "定价策略",
+    "nameEn": "Pricing Strategies and Tactics",
+    "shortEn": "Pricing Strategies and Tactics",
+    "group": "orange",
+    "purchasePrice": 16000
+  },
+  {
+    "index": 20,
+    "type": "rest",
+    "nameZh": "阅读周",
+    "nameEn": "Reading Week"
+  },
+  {
+    "index": 21,
+    "type": "course",
+    "assetId": "MSMK7027",
+    "nameZh": "全球政治经济",
+    "nameEn": "The Political Economy of Global Business",
+    "shortEn": "Global Political Economy",
+    "group": "red",
+    "purchasePrice": 18000
+  },
+  {
+    "index": 22,
+    "type": "email",
+    "nameZh": "邮件通知",
+    "nameEn": "Email"
+  },
+  {
+    "index": 23,
+    "type": "course",
+    "assetId": "MSMK7041",
+    "nameZh": "AIGC 营销",
+    "nameEn": "Artificial Intelligence Generated Content in Business",
+    "shortEn": "AIGC in Business",
+    "group": "red",
+    "purchasePrice": 19000
+  },
+  {
+    "index": 24,
+    "type": "course",
+    "assetId": "MSMK7045",
+    "nameZh": "零售创新",
+    "nameEn": "Retail-Driven Marketing Innovation",
+    "shortEn": "Retail Innovation",
+    "group": "red",
+    "purchasePrice": 20000
+  },
+  {
+    "index": 25,
+    "type": "mtr",
+    "nameZh": "金钟站",
+    "nameEn": "Admiralty Station",
+    "assetId": "MTR03",
+    "purchasePrice": 20000
+  },
+  {
+    "index": 26,
+    "type": "course",
+    "assetId": "MSMK7016",
+    "nameZh": "全球营销",
+    "nameEn": "Global Marketing",
+    "shortEn": "Global Marketing",
+    "group": "yellow",
+    "purchasePrice": 24000
+  },
+  {
+    "index": 27,
+    "type": "course",
+    "assetId": "MSMK7021",
+    "nameZh": "大数据消费分析",
+    "nameEn": "Big Data Consumer Analytics",
+    "shortEn": "Big Data Analytics",
+    "group": "yellow",
+    "purchasePrice": 25000
+  },
+  {
+    "index": 28,
+    "type": "utility",
+    "nameZh": "食堂",
+    "nameEn": "Canteen",
+    "assetId": "U02",
+    "purchasePrice": 15000
+  },
+  {
+    "index": 29,
+    "type": "course",
+    "assetId": "MSMK7044",
+    "nameZh": "AI 营销",
+    "nameEn": "AI in Marketing",
+    "shortEn": "AI in Marketing",
+    "group": "yellow",
+    "purchasePrice": 26000
+  },
+  {
+    "index": 30,
+    "type": "go_warning",
+    "nameZh": "进入学术警告室",
+    "nameEn": "Go to Academic Warning Room"
+  },
+  {
+    "index": 31,
+    "type": "course",
+    "assetId": "MSMK7001",
+    "nameZh": "营销管理",
+    "nameEn": "Marketing Management",
+    "shortEn": "Marketing Management",
+    "group": "green",
+    "purchasePrice": 30000
+  },
+  {
+    "index": 32,
+    "type": "course",
+    "assetId": "MSMK7004",
+    "nameZh": "数字营销",
+    "nameEn": "Digital Marketing",
+    "shortEn": "Digital Marketing",
+    "group": "green",
+    "purchasePrice": 32000
+  },
+  {
+    "index": 33,
+    "type": "announcement",
+    "nameZh": "教务处公告",
+    "nameEn": "Academic Announcement"
+  },
+  {
+    "index": 34,
+    "type": "course",
+    "assetId": "MSMK7002",
+    "nameZh": "消费者洞察",
+    "nameEn": "Consumer Insights",
+    "shortEn": "Consumer Insights",
+    "group": "green",
+    "purchasePrice": 34000
+  },
+  {
+    "index": 35,
+    "type": "mtr",
+    "nameZh": "九龙塘站",
+    "nameEn": "Kowloon Tong Station",
+    "assetId": "MTR04",
+    "purchasePrice": 20000
+  },
+  {
+    "index": 36,
+    "type": "email",
+    "nameZh": "邮件通知",
+    "nameEn": "Email"
+  },
+  {
+    "index": 37,
+    "type": "course",
+    "assetId": "MSMK7003",
+    "nameZh": "营销调研",
+    "nameEn": "Applied Marketing Research and Metrics",
+    "shortEn": "Marketing Research",
+    "group": "green",
+    "purchasePrice": 36000
+  },
+  {
+    "index": 38,
+    "type": "tax",
+    "nameZh": "奢侈税",
+    "nameEn": "Luxury Tax",
+    "amount": 10000
+  },
+  {
+    "index": 39,
+    "type": "course",
+    "assetId": "MSMK7005",
+    "nameZh": "营销战略模拟",
+    "nameEn": "Marketing Strategy Simulation",
+    "shortEn": "Strategy Simulation",
+    "group": "deep_blue",
+    "purchasePrice": 45000
+  }
+]

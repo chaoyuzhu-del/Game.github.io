@@ -1,0 +1,182 @@
+[
+  {
+    "id": "P01",
+    "nameZh": "你好港大",
+    "nameEn": "Hello HKU",
+    "descriptionZh": "完成第一局正式个人结算。",
+    "metric": "firstCompleted",
+    "rewardType": "honor_only",
+    "descriptionEn": "Complete your first recorded game."
+  },
+  {
+    "id": "P02",
+    "nameZh": "初入商界",
+    "nameEn": "Business Beginner",
+    "descriptionZh": "第一次获得课程。",
+    "metric": "firstCourse",
+    "rewardType": "honor_only",
+    "descriptionEn": "Acquire your first course."
+  },
+  {
+    "id": "P03",
+    "nameZh": "首战告捷",
+    "nameEn": "First Victory",
+    "descriptionZh": "首次胜利。",
+    "metric": "firstWin",
+    "rewardType": "honor_only",
+    "descriptionEn": "Win your first game."
+  },
+  {
+    "id": "P04",
+    "nameZh": "A+传说",
+    "nameEn": "A+ Legend",
+    "descriptionZh": "首次拥有A+课程。",
+    "metric": "firstAPlus",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own your first A+ course."
+  },
+  {
+    "id": "P05",
+    "nameZh": "终极卷王",
+    "nameEn": "Ultimate Overachiever",
+    "descriptionZh": "同时拥有5门A+课程。",
+    "metric": "fiveAPlus",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own five A+ courses simultaneously."
+  },
+  {
+    "id": "P06",
+    "nameZh": "营销大师",
+    "nameEn": "Marketing Master",
+    "descriptionZh": "同时拥有全部5门核心课。",
+    "metric": "allCore",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own all five core courses simultaneously."
+  },
+  {
+    "id": "P07",
+    "nameZh": "战略模拟之王",
+    "nameEn": "Strategy Simulation King",
+    "descriptionZh": "7005达到A+。",
+    "metric": "7005APlus",
+    "rewardType": "honor_only",
+    "descriptionEn": "Raise MSMK7005 to A+."
+  },
+  {
+    "id": "P08",
+    "nameZh": "港岛地主",
+    "nameEn": "Hong Kong Landlord",
+    "descriptionZh": "同时拥有15门课程。",
+    "metric": "15Courses",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own 15 courses simultaneously."
+  },
+  {
+    "id": "P09",
+    "nameZh": "港铁之王",
+    "nameEn": "MTR King",
+    "descriptionZh": "拥有4个未抵押地铁站。",
+    "metric": "4ActiveMTR",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own all four active MTR stations."
+  },
+  {
+    "id": "P10",
+    "nameZh": "百万富翁",
+    "nameEn": "Millionaire",
+    "descriptionZh": "现金达到HK$1,000,000。",
+    "metric": "millionCash",
+    "rewardType": "honor_only",
+    "descriptionEn": "Reach HK$1,000,000 cash."
+  },
+  {
+    "id": "P11",
+    "nameZh": "商业帝国",
+    "nameEn": "Business Empire",
+    "descriptionZh": "同时拥有3个完整未抵押颜色组，不含7005。",
+    "metric": "3ActiveGroups",
+    "rewardType": "honor_only",
+    "descriptionEn": "Own three active complete color groups, excluding 7005."
+  },
+  {
+    "id": "P12",
+    "nameZh": "学术狙击手",
+    "nameEn": "Academic Sniper",
+    "descriptionZh": "首次学术举报攻击成功。",
+    "metric": "firstReportSuccess",
+    "rewardType": "honor_only",
+    "descriptionEn": "Succeed with Academic Report for the first time."
+  },
+  {
+    "id": "P13",
+    "nameZh": "复仇者",
+    "nameEn": "Avenger",
+    "descriptionZh": "成功攻击曾成功攻击自己的玩家。",
+    "metric": "revenge",
+    "rewardType": "honor_only",
+    "descriptionEn": "Successfully attack a player who previously attacked you successfully."
+  },
+  {
+    "id": "P14",
+    "nameZh": "绝对防御",
+    "nameEn": "Absolute Defense",
+    "descriptionZh": "累计5次免疫本应成功的攻击。",
+    "metric": "5Immunities",
+    "rewardType": "honor_only",
+    "descriptionEn": "Accumulate five immunities against otherwise successful attacks."
+  },
+  {
+    "id": "P15",
+    "nameZh": "绝地翻盘",
+    "nameEn": "Against All Odds",
+    "descriptionZh": "一局内现金曾低于HK$5,000并最终获胜。",
+    "metric": "comebackWin",
+    "rewardType": "honor_only",
+    "descriptionEn": "Fall below HK$5,000 cash and win the same match."
+  },
+  {
+    "id": "P16",
+    "nameZh": "以一敌五",
+    "nameEn": "One Against Five",
+    "descriptionZh": "六人局获胜。",
+    "metric": "win6",
+    "rewardType": "honor_only",
+    "descriptionEn": "Win a six-player match."
+  },
+  {
+    "id": "P17",
+    "nameZh": "困难征服者",
+    "nameEn": "Hard Mode Conqueror",
+    "descriptionZh": "战胜全部设为困难的AI。",
+    "metric": "allHardWin",
+    "rewardType": "honor_only",
+    "descriptionEn": "Win against opponents all set to Hard."
+  },
+  {
+    "id": "P18",
+    "nameZh": "十一面人生",
+    "nameEn": "Eleven Lives",
+    "descriptionZh": "分别使用全部11种角色获得至少一次胜利。",
+    "metric": "winAllRoles",
+    "rewardType": "honor_only",
+    "descriptionEn": "Win at least once with each of the 11 characters."
+  },
+  {
+    "id": "P19",
+    "nameZh": "港硕传奇",
+    "nameEn": "Master’s Legend",
+    "descriptionZh": "累计50场正式胜利。",
+    "metric": "50Wins",
+    "rewardType": "honor_only",
+    "descriptionEn": "Accumulate 50 recorded wins."
+  },
+  {
+    "id": "P20",
+    "nameZh": "完美毕业",
+    "nameEn": "Perfect Graduation",
+    "descriptionZh": "未曾被强制进入警告室且获胜。",
+    "metric": "noJailWin",
+    "rewardType": "honor_only",
+    "descriptionEn": "Win without ever being forcibly confined in the warning room."
+  }
+]

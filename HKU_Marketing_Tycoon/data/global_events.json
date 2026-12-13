@@ -1,0 +1,134 @@
+[
+  {
+    "id": "W01",
+    "nameZh": "全校奖学金",
+    "nameEn": "University-wide Scholarship",
+    "effect": "ALL_CASH",
+    "durationRounds": 0,
+    "paramsRef": "globalEvents.W01",
+    "descriptionZh": "所有存活玩家立即获得HK$8,000。",
+    "descriptionEn": "All living players immediately receive HK$8,000.",
+    "illustrationKey": "global-events/W01.svg"
+  },
+  {
+    "id": "W02",
+    "nameZh": "AI工具普及",
+    "nameEn": "AI Productivity Boost",
+    "effect": "UPGRADE_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W02",
+    "descriptionZh": "升级费用减少25%，持续2轮。",
+    "descriptionEn": "Upgrade cost reduced 25% for 2 rounds.",
+    "illustrationKey": "global-events/W02.svg"
+  },
+  {
+    "id": "W03",
+    "nameZh": "招聘旺季",
+    "nameEn": "Peak Recruitment Season",
+    "effect": "GO_BONUS",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W03",
+    "descriptionZh": "起点额外+HK$5,000，持续2轮。",
+    "descriptionEn": "Extra HK$5,000 at GO for 2 rounds.",
+    "illustrationKey": "global-events/W03.svg"
+  },
+  {
+    "id": "W04",
+    "nameZh": "学生交通补贴",
+    "nameEn": "Student Transport Subsidy",
+    "effect": "MTR_FEE_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W04",
+    "descriptionZh": "地铁收费减少50%，持续2轮。",
+    "descriptionEn": "MTR fees reduced 50% for 2 rounds.",
+    "illustrationKey": "global-events/W04.svg"
+  },
+  {
+    "id": "W05",
+    "nameZh": "八号风球",
+    "nameEn": "Typhoon Signal No. 8",
+    "effect": "HALF_MOVEMENT",
+    "durationRounds": 1,
+    "paramsRef": "globalEvents.W05",
+    "descriptionZh": "正常骰子移动减半向上取整，持续1轮。",
+    "descriptionEn": "Normal dice movement halved rounded up for 1 round.",
+    "illustrationKey": "global-events/W05.svg"
+  },
+  {
+    "id": "W06",
+    "nameZh": "港铁故障",
+    "nameEn": "MTR Service Disruption",
+    "effect": "MTR_FEE_ZERO",
+    "durationRounds": 1,
+    "paramsRef": "globalEvents.W06",
+    "descriptionZh": "地铁站不收费，持续1轮。",
+    "descriptionEn": "MTR fees suspended for 1 round.",
+    "illustrationKey": "global-events/W06.svg"
+  },
+  {
+    "id": "W07",
+    "nameZh": "香港生活成本上涨",
+    "nameEn": "Rising Cost of Living",
+    "effect": "ALL_CASH",
+    "durationRounds": 0,
+    "paramsRef": "globalEvents.W07",
+    "descriptionZh": "所有存活玩家立即各付银行HK$6,000；先锁定各自金额、统一结算。",
+    "descriptionEn": "All living players immediately owe HK$6,000 each; lock amounts and resolve as a batch.",
+    "illustrationKey": "global-events/W07.svg"
+  },
+  {
+    "id": "W08",
+    "nameZh": "学校财政紧缩",
+    "nameEn": "University Budget Cuts",
+    "effect": "BASE_GO_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W08",
+    "descriptionZh": "起点基础奖励降低25%，持续2轮。",
+    "descriptionEn": "Base GO reward reduced 25% for 2 rounds.",
+    "illustrationKey": "global-events/W08.svg"
+  },
+  {
+    "id": "W09",
+    "nameZh": "期末考试周",
+    "nameEn": "Final Examination Week",
+    "effect": "COURSE_AND_UPGRADE_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W09",
+    "descriptionZh": "课程补课费及升级费用各增加20%，持续2轮。",
+    "descriptionEn": "Course rent and upgrade costs rise 20% for 2 rounds.",
+    "illustrationKey": "global-events/W09.svg"
+  },
+  {
+    "id": "W10",
+    "nameZh": "经济衰退",
+    "nameEn": "Economic Downturn",
+    "effect": "ALL_RENT_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W10",
+    "descriptionZh": "全部资产收费降低30%，持续2轮。",
+    "descriptionEn": "All asset fees reduced 30% for 2 rounds.",
+    "illustrationKey": "global-events/W10.svg"
+  },
+  {
+    "id": "W11",
+    "nameZh": "学术诚信检查",
+    "nameEn": "Academic Integrity Inspection",
+    "effect": "NO_ATTACKS",
+    "durationRounds": 1,
+    "paramsRef": "globalEvents.W11",
+    "descriptionZh": "禁止所有付费及免费攻击，持续1轮；保留免费机会。",
+    "descriptionEn": "All paid/free attacks banned for 1 round; stored opportunities remain.",
+    "illustrationKey": "global-events/W11.svg"
+  },
+  {
+    "id": "W12",
+    "nameZh": "校园消费旺季",
+    "nameEn": "Campus Spending Season",
+    "effect": "UTILITY_FEE_MULTIPLIER",
+    "durationRounds": 2,
+    "paramsRef": "globalEvents.W12",
+    "descriptionZh": "打印店和食堂收费增加50%，持续2轮。",
+    "descriptionEn": "Printing shop and canteen fees rise 50% for 2 rounds.",
+    "illustrationKey": "global-events/W12.svg"
+  }
+]
